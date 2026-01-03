@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-02T21:49:06 UTC" name="Suite" finished-at="2026-01-02T21:52:17 UTC" duration-ms="191334">
+    <groups>
+    </groups>
+    <test started-at="2026-01-02T21:49:06 UTC" name="ChromeTest" finished-at="2026-01-02T21:50:45 UTC" duration-ms="98887">
+      <class name="Myntralogin.Myntraloginallwebelements.MyntraAlltestcase">
+        <test-method is-config="true" signature="LaunchBrowser(java.lang.String)[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@d29f28]" started-at="2026-01-02T21:49:06 UTC" name="LaunchBrowser" finished-at="2026-01-02T21:49:29 UTC" duration-ms="22978" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="TC_01Hoverover1()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@d29f28]" started-at="2026-01-02T21:49:29 UTC" name="TC_01Hoverover1" finished-at="2026-01-02T21:49:32 UTC" duration-ms="3365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_01Hoverover1 -->
+        <test-method is-config="true" signature="LaunchQuit()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@d29f28]" started-at="2026-01-02T21:49:32 UTC" name="LaunchQuit" finished-at="2026-01-02T21:49:33 UTC" duration-ms="303" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchQuit -->
+        <test-method is-config="true" signature="LaunchBrowser(java.lang.String)[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@d29f28]" started-at="2026-01-02T21:49:33 UTC" name="LaunchBrowser" finished-at="2026-01-02T21:49:45 UTC" duration-ms="12810" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="Tc_02AsociateDropdown()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@d29f28]" started-at="2026-01-02T21:49:45 UTC" name="Tc_02AsociateDropdown" finished-at="2026-01-02T21:49:59 UTC" duration-ms="13695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Tc_02AsociateDropdown -->
+        <test-method is-config="true" signature="LaunchQuit()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@d29f28]" started-at="2026-01-02T21:49:59 UTC" name="LaunchQuit" finished-at="2026-01-02T21:50:00 UTC" duration-ms="493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchQuit -->
+        <test-method is-config="true" signature="LaunchBrowser(java.lang.String)[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@d29f28]" started-at="2026-01-02T21:50:00 UTC" name="LaunchBrowser" finished-at="2026-01-02T21:50:16 UTC" duration-ms="16220" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="Testcase03_Doublecilck()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@d29f28]" started-at="2026-01-02T21:50:16 UTC" name="Testcase03_Doublecilck" finished-at="2026-01-02T21:50:44 UTC" duration-ms="28448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Testcase03_Doublecilck -->
+        <test-method is-config="true" signature="LaunchQuit()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@d29f28]" started-at="2026-01-02T21:50:44 UTC" name="LaunchQuit" finished-at="2026-01-02T21:50:45 UTC" duration-ms="529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchQuit -->
+      </class> <!-- Myntralogin.Myntraloginallwebelements.MyntraAlltestcase -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-01-02T21:50:45 UTC" name="EdgeTest" finished-at="2026-01-02T21:52:17 UTC" duration-ms="92253">
+      <class name="Myntralogin.Myntraloginallwebelements.MyntraAlltestcase">
+        <test-method is-config="true" signature="LaunchBrowser(java.lang.String)[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@5b03b9fe]" started-at="2026-01-02T21:50:45 UTC" name="LaunchBrowser" finished-at="2026-01-02T21:51:02 UTC" duration-ms="16727" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="TC_01Hoverover1()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@5b03b9fe]" started-at="2026-01-02T21:51:02 UTC" name="TC_01Hoverover1" finished-at="2026-01-02T21:51:05 UTC" duration-ms="3557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_01Hoverover1 -->
+        <test-method is-config="true" signature="LaunchQuit()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@5b03b9fe]" started-at="2026-01-02T21:51:05 UTC" name="LaunchQuit" finished-at="2026-01-02T21:51:06 UTC" duration-ms="445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchQuit -->
+        <test-method is-config="true" signature="LaunchBrowser(java.lang.String)[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@5b03b9fe]" started-at="2026-01-02T21:51:06 UTC" name="LaunchBrowser" finished-at="2026-01-02T21:51:21 UTC" duration-ms="15447" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="Tc_02AsociateDropdown()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@5b03b9fe]" started-at="2026-01-02T21:51:21 UTC" name="Tc_02AsociateDropdown" finished-at="2026-01-02T21:51:34 UTC" duration-ms="12585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Tc_02AsociateDropdown -->
+        <test-method is-config="true" signature="LaunchQuit()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@5b03b9fe]" started-at="2026-01-02T21:51:34 UTC" name="LaunchQuit" finished-at="2026-01-02T21:51:34 UTC" duration-ms="499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchQuit -->
+        <test-method is-config="true" signature="LaunchBrowser(java.lang.String)[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@5b03b9fe]" started-at="2026-01-02T21:51:34 UTC" name="LaunchBrowser" finished-at="2026-01-02T21:51:50 UTC" duration-ms="16012" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="Testcase03_Doublecilck()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@5b03b9fe]" started-at="2026-01-02T21:51:50 UTC" name="Testcase03_Doublecilck" finished-at="2026-01-02T21:52:17 UTC" duration-ms="26332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Testcase03_Doublecilck -->
+        <test-method is-config="true" signature="LaunchQuit()[pri:0, instance:Myntralogin.Myntraloginallwebelements.MyntraAlltestcase@5b03b9fe]" started-at="2026-01-02T21:52:17 UTC" name="LaunchQuit" finished-at="2026-01-02T21:52:17 UTC" duration-ms="633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaunchQuit -->
+      </class> <!-- Myntralogin.Myntraloginallwebelements.MyntraAlltestcase -->
+    </test> <!-- EdgeTest -->
+  </suite> <!-- Suite -->
+</testng-results>
